@@ -1,0 +1,9 @@
+
+<resources>
+
+    <string name="app_name">StudyLock</string>
+
+    <string name="focus_service_description">StudyLock uses an optional Accessibility Service to detect when you open apps selected for restriction during your scheduled focus hours. When a selected app opens during its restricted time, StudyLock returns you to the Home screen. The service does not request screen text contents or upload app activity. You can pause restrictions inside StudyLock or disable this service in Android Accessibility settings at any time.</string>
+    <string name="accessibility_service_description">StudyLock detects restricted apps during your scheduled focus time and returns you to the home screen.</string>
+
+</resources>

@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Grey notebook page -->
+    <path
+        android:fillColor="#A6AFBC"
+        android:pathData="M19.5,7.5 H34 V40.5 H19.5 Z" />
+
+    <!-- Dark navy notebook binding -->
+    <path
+        android:fillColor="#203354"
+        android:pathData="M13.3,7.5 H19.5 V40.5 H13.3 Z" />
+
+    <!-- Three notebook binding tabs -->
+    <path
+        android:fillColor="#203354"
+        android:pathData="
+            M10,13 H13.3 V16.5 H10 Z
+            M10,20.5 H13.3 V24 H10 Z
+            M10,27.5 H13.3 V31 H10 Z" />
+
+</vector>

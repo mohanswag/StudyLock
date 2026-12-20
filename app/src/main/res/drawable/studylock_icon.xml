@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Purple rounded background -->
+    <path
+        android:fillColor="#5B21B6"
+        android:pathData="
+            M24,0
+            L84,0
+            C97,0 108,11 108,24
+            L108,84
+            C108,97 97,108 84,108
+            L24,108
+            C11,108 0,97 0,84
+            L0,24
+            C0,11 11,0 24,0
+            Z" />
+
+    <!-- White lock shackle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="
+            M42,51
+            L42,43
+            C42,36 47,31 54,31
+            C61,31 66,36 66,43
+            L66,51" />
+
+    <!-- White lock body -->
+    <path
+        android:fillColor="#F8F3FF"
+        android:pathData="
+            M39,49
+            L69,49
+            C74,49 77,53 77,57
+            L77,73
+            C77,79 74,82 69,82
+            L39,82
+            C34,82 31,79 31,73
+            L31,57
+            C31,53 34,49 39,49
+            Z" />
+
+    <!-- Left book page -->
+    <path
+        android:fillColor="#3B0F86"
+        android:pathData="
+            M40,60
+            Q47,57 53,62
+            L53,74
+            Q47,69 40,71
+            Z" />
+
+    <!-- Right book page -->
+    <path
+        android:fillColor="#3B0F86"
+        android:pathData="
+            M68,60
+            Q61,57 55,62
+            L55,74
+            Q61,69 68,71
+            Z" />
+
+</vector>
